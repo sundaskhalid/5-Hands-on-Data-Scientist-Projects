@@ -99,34 +99,5 @@ Each notebook includes:
 
 Full explanations and walkthrough videos are available on Teachable.
 
----
-
-## 🧠 Skills Demonstrated
-
-- Exploratory Data Analysis (EDA)  
-- Feature Engineering  
-- Machine Learning Modeling  
-- A/B Testing & Causal Inference  
-- Time Series Forecasting  
-- Geospatial Analysis & Clustering (K-Means, DBSCAN, HDBSCAN)  
-- Dimensionality Reduction (UMAP, PCA)  
-- Data Visualization (Matplotlib, Seaborn, Folium)  
-- Model Evaluation & Interpretation  
-
----
-
-## ⭐ How to Use This Repository
-
-1. Explore each notebook to understand the data science workflow.
-2. Run projects locally or in Google Colab.
-3. Visit Teachable for detailed breakdown videos and future work ideas.
-
----
-
-## 🙌 Feedback & Contributions
-
-Suggestions and improvements are welcome!  
-Feel free to open an issue or submit a pull request.
-
 
 
