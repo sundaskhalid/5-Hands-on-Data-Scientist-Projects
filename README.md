@@ -2,7 +2,7 @@
 
 This repository contains **five end-to-end data science projects** built using real-world datasets. Each project demonstrates practical workflows including data cleaning, exploratory analysis, machine learning, forecasting, experimentation, and geospatial modeling.
 
-A full **detailed breakdown of every project**—including explanations, guided videos, and future work ideas—is available on Teachable.
+A full **detailed breakdown of every project** including explanations, guided videos, and future work ideas is available on Teachable.
 
 ---
 
