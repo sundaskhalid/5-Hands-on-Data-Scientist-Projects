@@ -92,12 +92,4 @@ Full explanations and walkthrough videos are available on Teachable.
 Suggestions and improvements are welcome!  
 
 
-Each notebook includes:
-- Clean and documented code  
-- Visualizations  
-- Summary insights  
-
-Full explanations and walkthrough videos are available on Teachable.
-
-
 
