@@ -45,13 +45,15 @@ A full **detailed breakdown of every project** including explanations, guided vi
 
 ## 📂 Repository Structure
 
-5-Hands-on-Data-Scientist-Projects/
-│── Airbnb_Insight_Data_Driven.ipynb
-│── Amazon_Sales_Insights_A_B_Testing.ipynb
-│── Uber_Fare_Prediction_Using_Spatial_Temporal.ipynb
-│── Walmart_Time_Series_Forecasting.ipynb
-│── Yelp_Business_Geospatial_Clustering.ipynb
-│── README.md
+
+- 5-Hands-on-Data-Scientist-Projects/
+  - Airbnb_Insight_Data_Driven.ipynb
+  - Amazon_Sales_Insights_A_B_Testing.ipynb
+  - Uber_Fare_Prediction_Using_Spatial_Temporal.ipynb
+  - Walmart_Time_Series_Forecasting.ipynb
+  - Yelp_Business_Geospatial_Clustering.ipynb
+  - README.md
+
 
 
 Each notebook includes:
