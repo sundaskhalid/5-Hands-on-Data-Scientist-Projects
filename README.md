@@ -13,28 +13,28 @@ A full **detailed breakdown of every project** including explanations, guided vi
 - Identified host segments and listing characteristics.
 - Built visual analytics to understand supply–demand patterns.
 
----
+
 
 ### **2. Amazon Sales Insights: A/B Testing & Engagement Analysis**
 - Conducted statistical A/B testing on experiment variants.
 - Measured uplift, significance, and user engagement changes.
 - Generated actionable insights for improving conversion rates.
 
----
+
 
 ### **3. Uber Fare Prediction Using Spatio-Temporal Modeling**
 - Engineered features using time, distance, and geospatial metadata.
 - Trained machine learning models for fare prediction.
 - Visualized ride density and spatial patterns.
 
----
+
 
 ### **4. Walmart Time Series Forecasting**
 - Developed store-item level sales forecasts using classical and ML models.
 - Analyzed seasonality, holiday effects, and store-level differences.
 - Compared model accuracy and identified optimal forecasting strategies.
 
----
+
 
 ### **5. Yelp Business Geospatial Clustering**
 - Analyzed 150k+ Yelp businesses using clustering algorithms.
