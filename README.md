@@ -1,4 +1,4 @@
-# 📘 5 Hands-on Data Science Projects
+# 5 Hands-on Data Science Projects
 
 This repository contains **five end-to-end data science projects** built using real-world datasets. Each project demonstrates practical workflows including data cleaning, exploratory analysis, machine learning, forecasting, experimentation, and geospatial modeling.
 
@@ -6,7 +6,7 @@ A full **detailed breakdown of every project** including explanations, guided vi
 
 ---
 
-## 🚀 Projects Included
+## Projects Included
 
 ### **1. Airbnb Insight: Data-Driven Personalized Recommendations**
 - Explored pricing, occupancy, and location trends.
@@ -43,7 +43,7 @@ A full **detailed breakdown of every project** including explanations, guided vi
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 
 - 5-Hands-on-Data-Scientist-Projects/
@@ -65,7 +65,7 @@ Full explanations and walkthrough videos are available on Teachable.
 
 ---
 
-## 🧠 Skills Demonstrated
+## Skills Demonstrated
 
 - Exploratory Data Analysis (EDA)  
 - Feature Engineering  
@@ -79,7 +79,7 @@ Full explanations and walkthrough videos are available on Teachable.
 
 ---
 
-## ⭐ How to Use This Repository
+## How to Use This Repository
 
 1. Explore each notebook to understand the data science workflow.
 2. Run projects locally or in Google Colab.
@@ -87,7 +87,7 @@ Full explanations and walkthrough videos are available on Teachable.
 
 ---
 
-## 🙌 Feedback & Contributions
+## Feedback & Contributions
 
 Suggestions and improvements are welcome!  
 
