@@ -2,7 +2,13 @@
 
 This repository contains **five end-to-end data science projects** built using real-world datasets. Each project demonstrates practical workflows including data cleaning, exploratory analysis, machine learning, forecasting, experimentation, and geospatial modeling.
 
+## About the Course
+
+This repository is part of a tutorial we host on Teachable.
+
 A full **detailed breakdown of every project** including explanations, guided videos, and future work ideas is available on Teachable.
+
+To fully take advantage of this repository, check out the [5 Data Scientist Hands-on Projects course](https://sklab.io/p/datascience).
 
 ---
 
