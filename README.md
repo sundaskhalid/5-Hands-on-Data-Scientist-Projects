@@ -8,7 +8,7 @@ This repository is part of a tutorial we host on Teachable.
 
 A full **detailed breakdown of every project** including explanations, guided videos, and future work ideas is available on Teachable.
 
-To fully take advantage of this repository, check out the [5 Data Scientist Hands-on Projects course](https://sklab.io/p/datascience).
+To fully take advantage of this repository, check out the [5 Data Scientist Hands-on Projects course](https://courses.sundaskhalid.com/p/datascience).
 
 ---
 
